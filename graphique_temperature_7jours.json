@@ -1,125 +1,5 @@
 [
   {
-    "heure": "2026-11-23 00:59:54",
-    "temperature": 5.6,
-    "point_rosee": 4.7
-  },
-  {
-    "heure": "2026-11-23 01:59:55",
-    "temperature": 5.4,
-    "point_rosee": 4.0
-  },
-  {
-    "heure": "2026-11-23 02:59:56",
-    "temperature": 5.1,
-    "point_rosee": 3.8
-  },
-  {
-    "heure": "2026-11-23 03:59:56",
-    "temperature": 4.7,
-    "point_rosee": 3.7
-  },
-  {
-    "heure": "2026-11-23 04:59:56",
-    "temperature": 4.8,
-    "point_rosee": 3.7
-  },
-  {
-    "heure": "2026-11-23 05:59:58",
-    "temperature": 4.6,
-    "point_rosee": 3.5
-  },
-  {
-    "heure": "2026-11-23 06:59:47",
-    "temperature": 4.6,
-    "point_rosee": 3.3
-  },
-  {
-    "heure": "2026-11-23 07:59:49",
-    "temperature": 4.6,
-    "point_rosee": 3.4
-  },
-  {
-    "heure": "2026-11-23 08:59:50",
-    "temperature": 4.4,
-    "point_rosee": 3.8
-  },
-  {
-    "heure": "2026-11-23 09:59:53",
-    "temperature": 4.5,
-    "point_rosee": 3.9
-  },
-  {
-    "heure": "2026-11-23 10:59:56",
-    "temperature": 5.0,
-    "point_rosee": 3.6
-  },
-  {
-    "heure": "2026-11-23 11:59:57",
-    "temperature": 5.2,
-    "point_rosee": 4.0
-  },
-  {
-    "heure": "2026-11-23 12:59:58",
-    "temperature": 5.3,
-    "point_rosee": 4.2
-  },
-  {
-    "heure": "2026-11-23 13:59:49",
-    "temperature": 5.4,
-    "point_rosee": 4.6
-  },
-  {
-    "heure": "2026-11-23 14:59:49",
-    "temperature": 5.6,
-    "point_rosee": 4.6
-  },
-  {
-    "heure": "2026-11-23 15:59:49",
-    "temperature": 5.7,
-    "point_rosee": 4.5
-  },
-  {
-    "heure": "2026-11-23 16:59:51",
-    "temperature": 5.6,
-    "point_rosee": 4.6
-  },
-  {
-    "heure": "2026-11-23 17:59:53",
-    "temperature": 5.4,
-    "point_rosee": 4.6
-  },
-  {
-    "heure": "2026-11-23 18:59:53",
-    "temperature": 5.4,
-    "point_rosee": 4.6
-  },
-  {
-    "heure": "2026-11-23 19:59:53",
-    "temperature": 5.6,
-    "point_rosee": 4.8
-  },
-  {
-    "heure": "2026-11-23 20:59:54",
-    "temperature": 5.1,
-    "point_rosee": 4.6
-  },
-  {
-    "heure": "2026-11-23 21:59:55",
-    "temperature": 5.1,
-    "point_rosee": 4.5
-  },
-  {
-    "heure": "2026-11-23 22:59:56",
-    "temperature": 4.6,
-    "point_rosee": 4.1
-  },
-  {
-    "heure": "2026-11-23 23:59:57",
-    "temperature": 3.9,
-    "point_rosee": 3.5
-  },
-  {
     "heure": "2026-11-24 00:59:58",
     "temperature": 3.7,
     "point_rosee": 3.2
@@ -730,8 +610,123 @@
     "point_rosee": -3.3
   },
   {
-    "heure": "2026-11-29 02:54:49",
+    "heure": "2026-11-29 02:59:49",
     "temperature": -3.0,
     "point_rosee": -3.4
+  },
+  {
+    "heure": "2026-11-29 03:59:48",
+    "temperature": -3.6,
+    "point_rosee": -4.0
+  },
+  {
+    "heure": "2026-11-29 04:59:48",
+    "temperature": -3.7,
+    "point_rosee": -4.1
+  },
+  {
+    "heure": "2026-11-29 05:59:49",
+    "temperature": -3.7,
+    "point_rosee": -4.1
+  },
+  {
+    "heure": "2026-11-29 06:59:50",
+    "temperature": -3.6,
+    "point_rosee": -4.0
+  },
+  {
+    "heure": "2026-11-29 07:59:51",
+    "temperature": -2.7,
+    "point_rosee": -3.1
+  },
+  {
+    "heure": "2026-11-29 08:59:53",
+    "temperature": -2.7,
+    "point_rosee": -3.1
+  },
+  {
+    "heure": "2026-11-29 09:59:54",
+    "temperature": -2.1,
+    "point_rosee": -2.5
+  },
+  {
+    "heure": "2026-11-29 10:59:56",
+    "temperature": -1.1,
+    "point_rosee": -1.5
+  },
+  {
+    "heure": "2026-11-29 11:59:58",
+    "temperature": 0.5,
+    "point_rosee": -0.8
+  },
+  {
+    "heure": "2026-11-29 12:59:57",
+    "temperature": 2.2,
+    "point_rosee": -0.8
+  },
+  {
+    "heure": "2026-11-29 13:59:58",
+    "temperature": 2.7,
+    "point_rosee": -0.2
+  },
+  {
+    "heure": "2026-11-29 14:59:57",
+    "temperature": 3.9,
+    "point_rosee": 0.3
+  },
+  {
+    "heure": "2026-11-29 15:59:58",
+    "temperature": 3.6,
+    "point_rosee": 0.2
+  },
+  {
+    "heure": "2026-11-29 16:59:48",
+    "temperature": 3.5,
+    "point_rosee": 0.4
+  },
+  {
+    "heure": "2026-11-29 17:59:59",
+    "temperature": 3.2,
+    "point_rosee": 0.4
+  },
+  {
+    "heure": "2026-11-29 18:59:48",
+    "temperature": 3.3,
+    "point_rosee": 0.6
+  },
+  {
+    "heure": "2026-11-29 19:59:49",
+    "temperature": 3.6,
+    "point_rosee": 0.9
+  },
+  {
+    "heure": "2026-11-29 20:59:50",
+    "temperature": 3.3,
+    "point_rosee": 0.9
+  },
+  {
+    "heure": "2026-11-29 21:59:49",
+    "temperature": 3.0,
+    "point_rosee": 1.2
+  },
+  {
+    "heure": "2026-11-29 22:59:51",
+    "temperature": 3.2,
+    "point_rosee": 1.5
+  },
+  {
+    "heure": "2026-11-29 23:59:51",
+    "temperature": 2.9,
+    "point_rosee": 1.7
+  },
+  {
+    "heure": "2026-11-30 00:59:52",
+    "temperature": 3.0,
+    "point_rosee": 1.8
+  },
+  {
+    "heure": "2026-11-30 01:34:55",
+    "temperature": 3.1,
+    "point_rosee": 1.8
   }
 ]
