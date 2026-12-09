@@ -2,7 +2,8 @@
   "meteo": {
     "departement": "Haute-Savoie (74)",
     "alertes": [
-      "🟢 Aucune vigilance particulière"
+      "🟡 avalanches — Vigilance jaune",
+      "🟡 neige / verglas — Vigilance jaune"
     ]
   },
   "vigicrues": {
@@ -10,5 +11,5 @@
     "symbole": "🟢",
     "texte": "Vigilance verte"
   },
-  "mise_a_jour": "09/12/2026 16:21"
+  "mise_a_jour": "09/12/2026 16:25"
 }
