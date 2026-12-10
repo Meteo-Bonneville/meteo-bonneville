@@ -1,11 +1,11 @@
 {
-    "date": "2026-12-10 02:20:28",
-    "temperature": 2.6,
-    "temp_max_jour": 2.7,
-    "heure_temp_max": "01:49",
+    "date": "2026-12-10 02:30:27",
+    "temperature": 2.8,
+    "temp_max_jour": 2.8,
+    "heure_temp_max": "02:30",
     "heure_temp_min": "00:00",
     "temp_min_jour": 2.3,
-    "humidite": 97.0,
+    "humidite": 96.0,
     "pression": 1025.7,
     "vent": 0.0,
     "rafale": 0.0,
@@ -17,6 +17,6 @@
     "pluie_totale": 0.2,
     "uv": 0.0,
     "rayonnement": 0.0,
-    "observation_epoch": 1796865628,
+    "observation_epoch": 1796866227,
     "source": "Weather Underground"
 }
