@@ -1,12 +1,12 @@
 {
   "periode_debut": "20261201",
-  "periode_fin": "20261210",
-  "nombre_releves": 215,
+  "periode_fin": "20261211",
+  "nombre_releves": 239,
   "temperature_min": -3.5,
   "date_temperature_min": "2026-12-02",
   "temperature_max": 9.0,
   "date_temperature_max": "2026-12-01",
-  "rafale_max": 19.8,
+  "rafale_max": 27.7,
   "date_rafale_max": "2026-12-10",
-  "pluie_cumulee": 4.96
+  "pluie_cumulee": 28.12
 }
