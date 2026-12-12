@@ -1,6 +1,6 @@
 {
-    "date": "2026-12-12 02:10:31",
-    "temperature": 3.1,
+    "date": "2026-12-12 02:20:30",
+    "temperature": 3.2,
     "temp_max_jour": 3.7,
     "heure_temp_max": "00:10",
     "heure_temp_min": "01:30",
@@ -11,12 +11,12 @@
     "rafale": 0.0,
     "rafale_max_jour": 3.2,
     "heure_rafale_max": "01:50",
-    "direction": 114.0,
-    "point_rosee": 2.8,
+    "direction": 150.0,
+    "point_rosee": 2.9,
     "pluie_h": 0.0,
     "pluie_totale": 0.0,
     "uv": 0.0,
     "rayonnement": 0.0,
-    "observation_epoch": 1797037831,
+    "observation_epoch": 1797038430,
     "source": "Weather Underground"
 }
