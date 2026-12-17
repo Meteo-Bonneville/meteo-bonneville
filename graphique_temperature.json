@@ -1,6 +1,6 @@
 {
   "station": "IBONNE133",
-  "nombre_points": 154,
+  "nombre_points": 158,
   "donnees": [
     {
       "heure": "2026-12-17 00:04:56",
@@ -768,9 +768,29 @@
       "point_rosee": 2.5
     },
     {
-      "heure": "2026-12-17 12:49:48",
-      "temperature": 8.6,
+      "heure": "2026-12-17 12:49:59",
+      "temperature": 8.5,
       "point_rosee": 2.9
+    },
+    {
+      "heure": "2026-12-17 12:54:48",
+      "temperature": 8.5,
+      "point_rosee": 2.5
+    },
+    {
+      "heure": "2026-12-17 12:59:59",
+      "temperature": 8.6,
+      "point_rosee": 2.7
+    },
+    {
+      "heure": "2026-12-17 13:04:47",
+      "temperature": 8.5,
+      "point_rosee": 2.9
+    },
+    {
+      "heure": "2026-12-17 13:09:47",
+      "temperature": 8.2,
+      "point_rosee": 3.1
     }
   ]
 }
