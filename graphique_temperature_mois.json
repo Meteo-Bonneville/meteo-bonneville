@@ -3130,8 +3130,123 @@
     "point_rosee": 2.8
   },
   {
-    "heure": "2026-12-28 01:19:52",
-    "temperature": 4.3,
+    "heure": "2026-12-28 01:59:54",
+    "temperature": 4.5,
+    "point_rosee": 2.6
+  },
+  {
+    "heure": "2026-12-28 02:59:54",
+    "temperature": 4.6,
+    "point_rosee": 2.5
+  },
+  {
+    "heure": "2026-12-28 03:59:56",
+    "temperature": 4.7,
+    "point_rosee": 2.5
+  },
+  {
+    "heure": "2026-12-28 04:59:59",
+    "temperature": 4.0,
+    "point_rosee": 2.4
+  },
+  {
+    "heure": "2026-12-28 05:59:48",
+    "temperature": 4.1,
+    "point_rosee": 2.3
+  },
+  {
+    "heure": "2026-12-28 06:59:50",
+    "temperature": 4.5,
+    "point_rosee": 2.3
+  },
+  {
+    "heure": "2026-12-28 07:59:52",
+    "temperature": 4.8,
+    "point_rosee": 2.4
+  },
+  {
+    "heure": "2026-12-28 08:59:54",
+    "temperature": 5.0,
+    "point_rosee": 2.2
+  },
+  {
+    "heure": "2026-12-28 09:59:54",
+    "temperature": 5.4,
+    "point_rosee": 2.4
+  },
+  {
+    "heure": "2026-12-28 10:59:55",
+    "temperature": 6.2,
     "point_rosee": 2.7
+  },
+  {
+    "heure": "2026-12-28 11:59:56",
+    "temperature": 8.3,
+    "point_rosee": 3.3
+  },
+  {
+    "heure": "2026-12-28 12:59:56",
+    "temperature": 10.1,
+    "point_rosee": 3.5
+  },
+  {
+    "heure": "2026-12-28 13:59:56",
+    "temperature": 9.9,
+    "point_rosee": 3.8
+  },
+  {
+    "heure": "2026-12-28 14:59:57",
+    "temperature": 10.4,
+    "point_rosee": 4.6
+  },
+  {
+    "heure": "2026-12-28 15:59:58",
+    "temperature": 10.2,
+    "point_rosee": 4.7
+  },
+  {
+    "heure": "2026-12-28 16:59:57",
+    "temperature": 9.6,
+    "point_rosee": 5.0
+  },
+  {
+    "heure": "2026-12-28 17:59:58",
+    "temperature": 8.9,
+    "point_rosee": 4.4
+  },
+  {
+    "heure": "2026-12-28 18:59:49",
+    "temperature": 8.6,
+    "point_rosee": 4.4
+  },
+  {
+    "heure": "2026-12-28 19:59:50",
+    "temperature": 7.7,
+    "point_rosee": 4.2
+  },
+  {
+    "heure": "2026-12-28 20:59:53",
+    "temperature": 7.1,
+    "point_rosee": 4.2
+  },
+  {
+    "heure": "2026-12-28 21:59:54",
+    "temperature": 6.7,
+    "point_rosee": 4.3
+  },
+  {
+    "heure": "2026-12-28 22:59:57",
+    "temperature": 6.7,
+    "point_rosee": 4.3
+  },
+  {
+    "heure": "2026-12-28 23:59:57",
+    "temperature": 6.2,
+    "point_rosee": 4.1
+  },
+  {
+    "heure": "2026-12-29 00:59:58",
+    "temperature": 6.1,
+    "point_rosee": 4.2
   }
 ]
