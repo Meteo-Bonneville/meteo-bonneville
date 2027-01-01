@@ -2,7 +2,7 @@
   "periode_debut": "20270101",
   "periode_fin": "20270101",
   "nombre_releves": 2,
-  "temperature_min": 2.1,
+  "temperature_min": 2.0,
   "date_temperature_min": "2027-01-01",
   "temperature_max": 4.6,
   "date_temperature_max": "2027-01-01",
