@@ -4,7 +4,7 @@
   "nombre_releves": 2,
   "temperature_min": 1.9,
   "date_temperature_min": "2027-01-01",
-  "temperature_max": 5.7,
+  "temperature_max": 6.0,
   "date_temperature_max": "2027-01-01",
   "rafale_max": 28.8,
   "date_rafale_max": "2027-01-01",
