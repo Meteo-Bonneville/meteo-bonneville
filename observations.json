@@ -1,5 +1,5 @@
 {
-    "date": "2027-01-02 05:50:37",
+    "date": "2027-01-02 06:00:37",
     "temperature": 3.6,
     "temp_max_jour": 7.1,
     "heure_temp_max": "00:00",
@@ -7,16 +7,16 @@
     "temp_min_jour": 3.4,
     "humidite": 93.0,
     "pression": 999.0,
-    "vent": 1.8,
-    "rafale": 1.8,
+    "vent": 0.0,
+    "rafale": 0.0,
     "rafale_max_jour": 32.0,
     "heure_rafale_max": "00:00",
-    "direction": 66.0,
+    "direction": 48.0,
     "point_rosee": 2.6,
-    "pluie_h": 1.6,
+    "pluie_h": 0.0,
     "pluie_totale": 3.0,
     "uv": 0.0,
     "rayonnement": 0.0,
-    "observation_epoch": 1798865437,
+    "observation_epoch": 1798866037,
     "source": "Weather Underground"
 }
